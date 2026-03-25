@@ -1,0 +1,163 @@
+{
+    "meta": {
+        "lang": "en",
+        "lastUpdated": "March 25, 2026"
+    },
+    "header": {
+        "subtitle": "Privacy Policy",
+        "effectiveDate": "Last Updated: March 25, 2026"
+    },
+    "toc": {
+        "title": "📑 Table of Contents",
+        "items": [
+            { "id": "en-1", "label": "Introduction" },
+            { "id": "en-2", "label": "Information Collected" },
+            { "id": "en-3", "label": "How We Use" },
+            { "id": "en-4", "label": "Third-Party Services" },
+            { "id": "en-5", "label": "Data Security" },
+            { "id": "en-6", "label": "Children's Privacy" },
+            { "id": "en-7", "label": "Policy Changes" },
+            { "id": "en-8", "label": "Contact Us" }
+        ]
+    },
+    "sections": [
+        {
+            "id": "en-1",
+            "num": 1,
+            "title": "Introduction",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Welcome to <strong>The Sound</strong>. This Privacy Policy explains how we handle information when you use our The Sound mobile application."
+                },
+                {
+                    "type": "paragraph",
+                    "html": "The Sound provides various relaxing sounds (white noise) that help you combine and create your own relaxing sound compositions."
+                },
+                {
+                    "type": "callout",
+                    "html": "<strong>⚠️ Summary:</strong> The Sound <em>does not collect</em> any of your personal information. The app operates entirely on your device."
+                }
+            ]
+        },
+        {
+            "id": "en-2",
+            "num": 2,
+            "title": "Information We Collect",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "<strong>The Sound does not collect, store, or share any of your personal information.</strong> The app operates entirely locally and does not require account creation."
+                },
+                {
+                    "type": "paragraph",
+                    "html": "However, we use <strong>Google AdMob</strong> to display advertisements. Google AdMob may collect:"
+                },
+                {
+                    "type": "list",
+                    "items": [
+                        "Device advertising identifier (Advertising ID)",
+                        "Device information (device type, operating system)",
+                        "Information about ad usage"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "html": "This information is collected by Google per <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google's Privacy Policy</a>."
+                }
+            ]
+        },
+        {
+            "id": "en-3",
+            "num": 3,
+            "title": "How We Use Information",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Since The Sound does not collect your personal information, we do not use it for any purpose."
+                },
+                {
+                    "type": "paragraph",
+                    "html": "Information collected by Google AdMob is used to:"
+                },
+                {
+                    "type": "list",
+                    "items": [
+                        "Display relevant advertisements",
+                        "Improve ad quality",
+                        "Measure ad effectiveness"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "en-4",
+            "num": 4,
+            "title": "Third-Party Services",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "The Sound app uses the following third-party services:"
+                },
+                {
+                    "type": "list",
+                    "items": [
+                        "<strong>Google AdMob:</strong> To display advertisements. See <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google's Privacy Policy</a>."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "html": "We do not control and are not responsible for the privacy practices of third-party services."
+                }
+            ]
+        },
+        {
+            "id": "en-5",
+            "num": 5,
+            "title": "Data Security",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Since The Sound does not collect or store personal data, there is no personal data that could be compromised. All your sound settings and preferences are stored locally on your device."
+                }
+            ]
+        },
+        {
+            "id": "en-6",
+            "num": 6,
+            "title": "Children's Privacy",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "The Sound is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided personal information, please contact us."
+                }
+            ]
+        },
+        {
+            "id": "en-7",
+            "num": 7,
+            "title": "Changes to This Policy",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "We may update this Privacy Policy from time to time. Changes will be posted within the app. Please review this page periodically."
+                }
+            ]
+        },
+        {
+            "id": "en-8",
+            "num": 8,
+            "title": "Contact Us",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "If you have any questions about this Privacy Policy, please contact us:"
+                },
+                {
+                    "type": "contact",
+                    "email": "mtoan2610@gmail.com"
+                }
+            ]
+        }
+    ]
+}

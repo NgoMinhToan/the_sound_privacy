@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for The Sound - Relaxing White Noise App">
+    <title>Privacy Policy | The Sound</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --primary-light: #16213e;
+            --accent: #0f3460;
+            --accent-light: #e94560;
+            --bg: #f5f7fa;
+            --card-bg: #ffffff;
+            --text: #2d3748;
+            --text-muted: #718096;
+            --border: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --radius: 12px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.8;
+            color: var(--text);
+            background: var(--bg);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Hero Header */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            color: white;
+            text-align: center;
+            padding: 60px 20px 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 3rem;
+            margin-bottom: 12px;
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero .subtitle {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.95);
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .effective-date {
+            margin-top: 20px;
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.8);
+            background: rgba(255,255,255,0.15);
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+        }
+
+        /* Navigation */
+        .nav-wrapper {
+            background: var(--card-bg);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow);
+        }
+
+        .nav-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            min-height: 52px;
+        }
+
+        .lang-btn {
+            padding: 7px 20px;
+            border: 1.5px solid var(--border);
+            background: transparent;
+            color: var(--text-muted);
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 500;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .lang-btn:hover:not(.active) {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* Main Content */
+        .main {
+            max-width: 780px;
+            margin: -30px auto 60px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+        }
+
+        .card-header {
+            padding: 48px 40px 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .card-header h2 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .toc-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 20px 40px;
+        }
+
+        .toc-item {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            padding: 5px 12px;
+            border-radius: 6px;
+            background: var(--bg);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .toc-item:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .card-body {
+            padding: 10px 40px 40px;
+        }
+
+        .lang-content {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        section {
+            margin-top: 36px;
+        }
+
+        section:first-child {
+            margin-top: 10px;
+        }
+
+        h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h3 .section-num {
+            background: var(--primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: var(--text);
+            font-size: 0.95rem;
+        }
+
+        ul {
+            margin: 12px 0 16px 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: var(--text);
+            font-size: 0.95rem;
+        }
+
+        li::marker {
+            color: var(--accent-light);
+        }
+
+        a {
+            color: var(--accent-light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .callout {
+            background: linear-gradient(135deg, #f0f4ff 0%, #f8f0ff 100%);
+            padding: 18px 22px;
+            border-radius: 10px;
+            margin: 18px 0;
+            border-left: 4px solid var(--accent-light);
+        }
+
+        .callout p {
+            margin-bottom: 0;
+            font-size: 0.92rem;
+        }
+
+        .callout strong {
+            color: var(--primary);
+        }
+
+        .contact-box {
+            background: var(--bg);
+            padding: 20px 24px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 14px;
+        }
+
+        .contact-box .email {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .contact-box .email a {
+            color: var(--primary);
+        }
+
+        .contact-box .email a:hover {
+            color: var(--accent-light);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px 40px;
+            color: var(--text-muted);
+            font-size: 0.82rem;
+        }
+
+        footer .brand {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 44px;
+            height: 44px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 50;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: var(--accent-light);
+            transform: translateY(-3px);
+        }
+
+        /* Print Styles */
+        @media print {
+            .hero { background: #333 !important; -webkit-print-color-adjust: exact; }
+            .nav-wrapper { display: none; }
+            .back-to-top { display: none; }
+            .card { box-shadow: none; border: 1px solid #ddd; }
+            .lang-content { display: block !important; page-break-before: always; }
+            .lang-content:first-child { page-break-before: avoid; }
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .hero { padding: 40px 16px 35px; }
+            .hero h1 { font-size: 1.7rem; }
+            .logo { font-size: 2.4rem; }
+            .card-header, .toc-list, .card-body { padding-left: 24px; padding-right: 24px; }
+            h3 { font-size: 1.05rem; }
+            .toc-list { gap: 6px; }
+            .toc-item { font-size: 0.78rem; padding: 4px 10px; }
+        }
+
+        /* Loading state */
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="logo">&#127925;</div>
+            <h1>The Sound</h1>
+            <p class="subtitle" id="heroSubtitle">Chính sách bảo mật</p>
+            <div class="effective-date" id="heroDate">Cập nhật lần cuối: 25 tháng 03, 2026</div>
+        </div>
+    </header>
+
+    <!-- Sticky Nav -->
+    <div class="nav-wrapper">
+        <div class="nav-inner">
+            <button class="lang-btn active" data-lang="vi">Tiếng Việt</button>
+            <button class="lang-btn" data-lang="en">English</button>
+        </div>
+    </div>
+
+    <!-- Main -->
+    <main class="main">
+        <div class="card">
+            <!-- Table of Contents -->
+            <div class="card-header">
+                <h2 id="tocTitle">📑 Mục lục</h2>
+            </div>
+            <div class="toc-list" id="toc">
+                <!-- TOC items will be rendered here -->
+            </div>
+
+            <div class="card-body">
+                <div id="content" class="lang-content active">
+                    <!-- Sections will be rendered here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 <span class="brand">The Sound</span>. All rights reserved.</p>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+
+    <script>
+        const langData = {};
+        let currentLang = 'vi';
+
+        async function loadLangData() {
+            try {
+                const [viRes, enRes] = await Promise.all([
+                    fetch('vi.json'),
+                    fetch('en.json')
+                ]);
+                langData.vi = await viRes.json();
+                langData.en = await enRes.json();
+                renderContent(currentLang);
+            } catch (err) {
+                console.error('Failed to load language data:', err);
+                document.getElementById('content').innerHTML = '<p class="loading">Failed to load content.</p>';
+            }
+        }
+
+        function renderContent(lang) {
+            const data = langData[lang];
+            if (!data) return;
+
+            // Update header
+            document.getElementById('heroSubtitle').textContent = data.header.subtitle;
+            document.getElementById('heroDate').textContent = data.header.effectiveDate;
+
+            // Update TOC title
+            document.getElementById('tocTitle').textContent = data.toc.title;
+
+            // Render TOC
+            const tocEl = document.getElementById('toc');
+            tocEl.innerHTML = data.toc.items.map(item => 
+                `<a class="toc-item" href="#${item.id}" onclick="scrollToSection(event, '${item.id}')">${item.label}</a>`
+            ).join('');
+
+            // Render sections
+            const contentEl = document.getElementById('content');
+            contentEl.innerHTML = data.sections.map(section => {
+                let html = `<section id="${section.id}">`;
+                html += `<h3><span class="section-num">${section.num}</span> ${section.title}</h3>`;
+
+                section.content.forEach(block => {
+                    if (block.type === 'paragraph') {
+                        html += `<p>${block.html}</p>`;
+                    } else if (block.type === 'callout') {
+                        html += `<div class="callout"><p>${block.html}</p></div>`;
+                    } else if (block.type === 'list') {
+                        html += '<ul>';
+                        block.items.forEach(item => {
+                            html += `<li>${item}</li>`;
+                        });
+                        html += '</ul>';
+                    } else if (block.type === 'contact') {
+                        html += `<div class="contact-box"><p class="email">&#9993;&#65039; <a href="mailto:${block.email}">${block.email}</a></p></div>`;
+                    }
+                });
+
+                html += '</section>';
+                return html;
+            }).join('');
+        }
+
+        function switchLang(lang) {
+            currentLang = lang;
+
+            // Update buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+
+            renderContent(lang);
+        }
+
+        function scrollToSection(e, id) {
+            e.preventDefault();
+            const target = document.getElementById(id);
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Init
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', () => switchLang(btn.dataset.lang));
+        });
+
+        // Back to top
+        const backBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            backBtn.classList.toggle('visible', window.scrollY > 400);
+        });
+        backBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Load data
+        loadLangData();
+    </script>
+</body>
+</html>

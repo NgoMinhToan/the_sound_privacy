@@ -1,0 +1,163 @@
+{
+    "meta": {
+        "lang": "vi",
+        "lastUpdated": "25 tháng 03, 2026"
+    },
+    "header": {
+        "subtitle": "Chính sách bảo mật",
+        "effectiveDate": "Cập nhật lần cuối: 25 tháng 03, 2026"
+    },
+    "toc": {
+        "title": "📑 Mục lục",
+        "items": [
+            { "id": "vi-1", "label": "Giới thiệu" },
+            { "id": "vi-2", "label": "Thông tin thu thập" },
+            { "id": "vi-3", "label": "Mục đích sử dụng" },
+            { "id": "vi-4", "label": "Dịch vụ bên thứ ba" },
+            { "id": "vi-5", "label": "Bảo mật dữ liệu" },
+            { "id": "vi-6", "label": "Quyền riêng tư trẻ em" },
+            { "id": "vi-7", "label": "Thay đổi chính sách" },
+            { "id": "vi-8", "label": "Liên hệ" }
+        ]
+    },
+    "sections": [
+        {
+            "id": "vi-1",
+            "num": 1,
+            "title": "Giới thiệu",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Chào mừng bạn đến với <strong>The Sound</strong>. Chính sách bảo mật này giải thích cách chúng tôi xử lý thông tin khi bạn sử dụng ứng dụng di động The Sound."
+                },
+                {
+                    "type": "paragraph",
+                    "html": "The Sound là ứng dụng cung cấp các loại âm thanh thư giãn (white noise), giúp bạn kết hợp và tạo thành tổ âm thanh thư giãn riêng theo sở thích của mình."
+                },
+                {
+                    "type": "callout",
+                    "html": "<strong>⚠️ Tóm tắt:</strong> The Sound <em>không thu thập</em> bất kỳ thông tin cá nhân nào của bạn. Ứng dụng hoạt động hoàn toàn trên thiết bị của bạn."
+                }
+            ]
+        },
+        {
+            "id": "vi-2",
+            "num": 2,
+            "title": "Thông tin chúng tôi thu thập",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "<strong>The Sound không thu thập, lưu trữ hoặc chia sẻ bất kỳ thông tin cá nhân nào của bạn.</strong> Ứng dụng hoạt động hoàn toàn cục bộ trên thiết bị và không yêu cầu tạo tài khoản."
+                },
+                {
+                    "type": "paragraph",
+                    "html": "Tuy nhiên, chúng tôi sử dụng <strong>Google AdMob</strong> để hiển thị quảng cáo. Google AdMob có thể thu thập:"
+                },
+                {
+                    "type": "list",
+                    "items": [
+                        "Mã định danh quảng cáo của thiết bị (Advertising ID)",
+                        "Thông tin về thiết bị (loại thiết bị, hệ điều hành)",
+                        "Thông tin về việc sử dụng quảng cáo"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "html": "Thông tin này được Google thu thập theo <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Chính sách bảo mật của Google</a>."
+                }
+            ]
+        },
+        {
+            "id": "vi-3",
+            "num": 3,
+            "title": "Mục đích sử dụng thông tin",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Vì The Sound không thu thập thông tin cá nhân, chúng tôi không sử dụng dữ liệu cá nhân cho bất kỳ mục đích nào."
+                },
+                {
+                    "type": "paragraph",
+                    "html": "Thông tin được Google AdMob thu thập được sử dụng để:"
+                },
+                {
+                    "type": "list",
+                    "items": [
+                        "Hiển thị quảng cáo phù hợp với bạn",
+                        "Cải thiện chất lượng quảng cáo",
+                        "Đo lường hiệu quả quảng cáo"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vi-4",
+            "num": 4,
+            "title": "Dịch vụ bên thứ ba",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Ứng dụng The Sound sử dụng dịch vụ bên thứ ba sau:"
+                },
+                {
+                    "type": "list",
+                    "items": [
+                        "<strong>Google AdMob:</strong> Hiển thị quảng cáo trong ứng dụng. Xem <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Chính sách bảo mật của Google</a>."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "html": "Chúng tôi không kiểm soát và không chịu trách nhiệm về hoạt động bảo mật của dịch vụ bên thứ ba."
+                }
+            ]
+        },
+        {
+            "id": "vi-5",
+            "num": 5,
+            "title": "Bảo mật dữ liệu",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Vì The Sound không thu thập hoặc lưu trữ dữ liệu cá nhân, không có dữ liệu cá nhân nào có thể bị xâm phạm. Tất cả cài đặt và tùy chọn âm thanh của bạn được lưu trữ cục bộ trên thiết bị."
+                }
+            ]
+        },
+        {
+            "id": "vi-6",
+            "num": 6,
+            "title": "Quyền riêng tư của trẻ em",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "The Sound không nhắm mục tiêu đến trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi. Nếu bạn là phụ huynh hoặc người giám hộ và biết rằng con bạn đã cung cấp thông tin cá nhân, vui lòng liên hệ với chúng tôi."
+                }
+            ]
+        },
+        {
+            "id": "vi-7",
+            "num": 7,
+            "title": "Thay đổi chính sách bảo mật",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Chúng tôi có thể cập nhật Chính sách bảo mật này theo thời gian. Mọi thay đổi sẽ được đăng trong ứng dụng. Bạn nên kiểm tra trang này định kỳ."
+                }
+            ]
+        },
+        {
+            "id": "vi-8",
+            "num": 8,
+            "title": "Liên hệ",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "html": "Nếu bạn có bất kỳ câu hỏi nào về Chính sách bảo mật này, vui lòng liên hệ:"
+                },
+                {
+                    "type": "contact",
+                    "email": "mtoan2610@gmail.com"
+                }
+            ]
+        }
+    ]
+}
